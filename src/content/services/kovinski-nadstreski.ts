@@ -150,6 +150,13 @@ export const kovinskiNadstreski: Service = {
   // Brez `woods`: samodejni razdelek o vrstah lesa na kovinski strani ni smiseln.
   woods: [],
   related: ["nadstreski-za-avto", "leseni-nadstreski", "ravne-strehe-epdm"],
+  // Z projekta nadstreška s teraso (Štajerska, 2026): cinkana jeklena
+  // konstrukcija s pohodno streho. Sklic, ne kopija.
+  dodatneFoto: [
+    { skupina: "nadstresek-terasa", ime: "nadstresek-terasa-konstrukcija" },
+    { skupina: "nadstresek-terasa", ime: "nadstresek-terasa-zakljucna-obroba" },
+    { skupina: "nadstresek-terasa", ime: "nadstresek-terasa-koncana" },
+  ],
   heroAlt:
     "Kovinski nadstrešek za avto z vroče cinkano in prašno barvano konstrukcijo — izvedba Struktura Plus",
 };

@@ -90,5 +90,11 @@ export const ravneStreheEpdm: Service = {
   ],
   offers: ["Nova ravna streha z EPDM", "Prenova ravne strehe", "Ravna streha na nadstrešku", "Hidroizolacija prizidka"],
   related: ["krovstvo-kleparstvo", "leseni-nadstreski", "nadstreski-za-avto"],
+  // Z projekta nadstreška s teraso (Štajerska, 2026): ista membrana je tam
+  // hkrati kritina nadstreška in podlaga pohodne terase. Sklic, ne kopija.
+  dodatneFoto: [
+    { skupina: "nadstresek-terasa", ime: "nadstresek-terasa-epdm" },
+    { skupina: "nadstresek-terasa", ime: "nadstresek-terasa-epdm-mrak" },
+  ],
   heroAlt: "Ravna streha z EPDM membrano in kleparskimi obrobami — izvedba Struktura Plus",
 };

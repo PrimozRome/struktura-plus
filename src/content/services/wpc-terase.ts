@@ -99,5 +99,12 @@ export const wpcTerase: Service = {
   offers: ["WPC terasa", "WPC obroba in stopnice", "Zamenjava lesene terase z WPC"],
   woods: ["WPC kompozit"],
   related: ["lesene-terase", "wpc-ograje", "wpc-fasade"],
+  // Z projekta nadstreška s teraso (Štajerska, 2026): WPC pod in ograja v
+  // odtenku golden teak nad pokritim vhodom. Sklic, ne kopija.
+  dodatneFoto: [
+    { skupina: "nadstresek-terasa", ime: "nadstresek-terasa-wpc-pod" },
+    { skupina: "nadstresek-terasa", ime: "nadstresek-terasa-koncana-stran" },
+    { skupina: "nadstresek-terasa", ime: "nadstresek-terasa-koncana" },
+  ],
   heroAlt: "WPC terasa s kompozitnimi deskami in aluminijasto podkonstrukcijo — izvedba Struktura Plus",
 };
