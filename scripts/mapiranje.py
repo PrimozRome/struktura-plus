@@ -239,6 +239,27 @@ GROUPS = {
     ("savna-interier-savna",   "Dokončana notranjost z vhodom v savno"),
     ("savna-interier-pocitek", "Kotiček za počitek pred savno z ležalnikom in solno svetilko"),
   ],
+  # --- Projekt: nadstrešek s teraso (Štajerska, 2026) -----------------------
+  # Lastna skupina projekta, ne storitve. Vrstni red tu je kronološki; galerija
+  # projekta ga po potrebi prerazporedi zaradi postavitve.
+  "nadstresek-terasa": [
+    ("nadstresek-terasa-koncana",                "Dokončan nadstrešek s teraso na strehi in ograjo iz WPC desk v odtenku golden teak"),
+    ("nadstresek-terasa-odstranitev-nadstreska", "Avtodvigalo dviguje odstranjen star nadstrešek s polikarbonatno kritino na tovornjak"),
+    ("nadstresek-terasa-odstranitev-podesta",    "Avtodvigalo dviguje star kovinski podest z lesenimi podnicami in ograjo"),
+    ("nadstresek-terasa-odvoz-strehe",           "Avtodvigalo odnaša odstranjeno streho starega nadstreška čez ograjo"),
+    ("nadstresek-terasa-konstrukcija-podpore",   "Jeklena konstrukcija na podpornikih ob stopnicah, z izkopanimi temelji v tlaku"),
+    ("nadstresek-terasa-konstrukcija-razpon",    "Razpon jeklene konstrukcije nad tlakovanim dvoriščem ob stopnicah v zgornje stanovanje"),
+    ("nadstresek-terasa-konstrukcija",           "Nova cinkana jeklena konstrukcija, pritrjena na hišo in podprta s podporniki"),
+    ("nadstresek-terasa-epdm",                   "Položena EPDM membrana na strehi nadstreška, obtežena s tlakovci"),
+    ("nadstresek-terasa-epdm-mrak",              "Mokra EPDM kritina na strehi nadstreška ob mraku, z razgledom na cesto"),
+    ("nadstresek-terasa-ograja-stebricki",       "Postavljeni aluminijasti stebrički ograje na EPDM kritini terase"),
+    ("nadstresek-terasa-zakljucna-obroba",       "Dokončan nadstrešek s temno kleparsko obrobo in vidnimi lesenimi legami"),
+    ("nadstresek-terasa-strop-opaz",             "Nadstrešek od spodaj z leseno oblogo stropa in temno obrobo, med izvedbo"),
+    ("nadstresek-terasa-stopnice-wpc",           "Vgrajevanje WPC podnic na jeklene stopnice ob hiši"),
+    ("nadstresek-terasa-pod-stopnicami",         "Leseni ladijski pod na stropu nadstreška in zaprta spodnja stran stopnic"),
+    ("nadstresek-terasa-koncana-stran",          "Dokončana terasa z WPC ograjo nad pokritim delom tlakovanega dvorišča"),
+    ("nadstresek-terasa-wpc-pod",                "WPC terasa v odtenku golden teak z ograjo in razgledom na vas"),
+  ],
   "vrtne-lope-ute-hiske": [
     ("vrtne-lope-hero", "Lesena vrtna hiška z macesnovo oblogo, letveno steno in teraso"),
     ("vrtne-lope-27",   "Lesena vrtna lopa z dvokapno streho in deskastimi vrati"),

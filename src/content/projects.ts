@@ -16,12 +16,67 @@ export const PROJECTS_READY = true;
 
 export const projects: Project[] = [
   {
+    slug: "nadstresek-s-teraso",
+    title: "Nadstrešek s teraso na strehi",
+    place: "Štajerska",
+    material: "pocinkano jeklo, aluminij, les, WPC, EPDM membrana",
+    year: 2026,
+    services: ["kovinski-nadstreski", "wpc-terase"],
+    summary:
+      "Nadstrešek, katerega streha je hkrati terasa zgornjega stanovanja: iz 6 m² podesta 20 m² pohodne površine, pokrite z EPDM membrano in obložene z WPC deskami.",
+    body: [
+      "Naročnik je želel celovito storitev — svetovanje in izvedbo na ključ. Obstoječe stanje je bilo zapuščina prejšnjih lastnikov, ki so skozi leta dodajali posamezne kose: kovinski podest z lesenimi podnicami in stopnicami je omogočal vhod v zgornje stanovanje, pred njim je stal majhen nadstrešek, nad vhodnimi vrati pa še eden. Skupaj je delovalo neurejeno, predvsem pa neuporabno — ob dežju pod podestom ni bilo mogoče sedeti, ker je voda pronicala med podnicami.",
+      "Obstoječi podest smo prestavili v levo, stopnice pa na njegovo nasprotno stran. S tem se je sprostil prostor za razširitev. Dodali smo 14 m² cinkane jeklene konstrukcije in površino podesta povečali s 6 na 20 m². Zgornje stanovanje je tako dobilo pravo teraso, spodaj pa je nastal pokrit prostor ob vhodu.",
+      "Med konstrukcijo in hišo smo vgradili 5 cm izolacije. Jeklo, pritrjeno neposredno na zid, bi delovalo kot toplotni most — po njem bi zimski hlad potoval v notranjost, na stiku pa bi se nabirala vlaga. Naročnik ima za prihodnje leto v načrtu še fasado, zato je bilo prekinitev mostu smiselno izvesti zdaj, ko je stik še dostopen.",
+      "Na teraso smo položili EPDM membrano. Ta tu ni le hidroizolacija, ampak kritina nadstreška — guma brez stikov, ki vodo prevzame in odvede, tako da pod njo ostane suho. Prav to je bila največja pomanjkljivost starega podesta. Šele nanjo je prišla WPC terasa v odtenku golden teak.",
+      "Teraso v nadstropju je bilo treba tudi zavarovati. Ograja ima aluminijaste stebričke in WPC deske v istem odtenku kot pod, tako da se tla in ograja berejo kot ena površina.",
+      "Ker si je naročnik želel še uporaben prostor pod stopnicami, smo stopnišče zaprli s spodnje strani. Stopnice smo obložili z WPC podnicami, strop nadstreška pa z lesenim ladijskim podom — ta pokritemu delu ob vhodu da toploto in naraven videz, ki ga kovinska konstrukcija sama po sebi nima.",
+    ],
+    scope: [
+      "Odstranitev dveh obstoječih nadstreškov in podesta",
+      "Prestavitev podesta in stopnic",
+      "Izdelava in montaža 14 m² cinkane jeklene konstrukcije",
+      "Vgradnja 5 cm izolacije na stiku konstrukcije in hiše",
+      "Polaganje EPDM membrane kot kritine",
+      "Polaganje WPC terase v odtenku golden teak",
+      "Izdelava in montaža ograje z aluminijastimi stebrički in WPC deskami",
+      "Obloga stopnic z WPC podnicami",
+      "Zapiranje stopnišča s spodnje strani",
+      "Montaža lesenega ladijskega poda na strop nadstreška",
+    ],
+    fotoSkupina: "nadstresek-terasa",
+    // Vrstni red je potek del, s pridržkom postavitve: ležeča fotografija
+    // zasede celo vrstico, zato so pokončne zbrane v trojice — sicer bi za
+    // osamljeno pokončno ostali dve prazni mesti do konca vrstice.
+    galerija: [
+      { skupina: "nadstresek-terasa", ime: "nadstresek-terasa-odstranitev-nadstreska" },
+      { skupina: "nadstresek-terasa", ime: "nadstresek-terasa-odstranitev-podesta" },
+      { skupina: "nadstresek-terasa", ime: "nadstresek-terasa-odvoz-strehe" },
+      { skupina: "nadstresek-terasa", ime: "nadstresek-terasa-konstrukcija-podpore" },
+      { skupina: "nadstresek-terasa", ime: "nadstresek-terasa-konstrukcija-razpon" },
+      { skupina: "nadstresek-terasa", ime: "nadstresek-terasa-konstrukcija" },
+      { skupina: "nadstresek-terasa", ime: "nadstresek-terasa-epdm" },
+      { skupina: "nadstresek-terasa", ime: "nadstresek-terasa-epdm-mrak" },
+      { skupina: "nadstresek-terasa", ime: "nadstresek-terasa-ograja-stebricki" },
+      { skupina: "nadstresek-terasa", ime: "nadstresek-terasa-zakljucna-obroba" },
+      { skupina: "nadstresek-terasa", ime: "nadstresek-terasa-strop-opaz" },
+      { skupina: "nadstresek-terasa", ime: "nadstresek-terasa-stopnice-wpc" },
+      { skupina: "nadstresek-terasa", ime: "nadstresek-terasa-pod-stopnicami" },
+      { skupina: "nadstresek-terasa", ime: "nadstresek-terasa-koncana-stran" },
+      { skupina: "nadstresek-terasa", ime: "nadstresek-terasa-wpc-pod" },
+    ],
+    naslovnica: { skupina: "nadstresek-terasa", ime: "nadstresek-terasa-koncana" },
+    imageAlt:
+      "Dokončan nadstrešek s teraso na strehi, z ograjo iz WPC desk v odtenku golden teak",
+    placeholder: false,
+  },
+  {
     slug: "vrtna-lopa-za-savno",
     title: "Vrtna lopa za zunanjo savno",
     place: "Osrednja Slovenija",
     material: "CLT, prezračevalna macesnova fasada, smrekov opaž, kamena volna",
     year: 2026,
-    service: "vrtne-lope-ute-hiske",
+    services: ["vrtne-lope-ute-hiske"],
     summary:
       "Lopa 6 × 2,5 m iz CLT plošč s prezračevalno macesnovo fasado in dvokapnim ostrešjem, zgrajena kot prostor za zunanjo savno.",
     body: [

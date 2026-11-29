@@ -62,7 +62,8 @@ export type Project = {
   place: string;
   material: string;
   year: number;
-  service: string;
+  /** Slugi storitev, na katere projekt kaže. Projekt lahko zajema več storitev. */
+  services: string[];
   summary: string;
   body: string[];
   /** Obseg del po postavkah — izpiše se kot seznam pod besedilom. */

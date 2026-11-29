@@ -39,7 +39,9 @@ export default async function ProjektPage({ params }: { params: Promise<{ slug: 
   const { slug } = await params;
   const p = getProject(slug);
   if (!p) notFound();
-  const service = getService(p.service);
+  const storitve = p.services
+    .map((slug) => getService(slug))
+    .filter((s): s is NonNullable<typeof s> => Boolean(s));
   const naslovna = naslovnaFoto(p);
   const slike = projektGalerija(p);
   const shema = projektShema(p);
@@ -99,10 +101,16 @@ export default async function ProjektPage({ params }: { params: Promise<{ slug: 
                 </ul>
               </section>
             )}
-            {service && (
+            {storitve.length > 0 && (
               <p>
-                Več o tej storitvi:{" "}
-                <Link href={`/storitve/${service.slug}`}>{service.navLabel}</Link>.
+                {storitve.length === 1 ? "Več o tej storitvi: " : "Več o teh storitvah: "}
+                {storitve.map((s, i) => (
+                  <span key={s.slug}>
+                    {i > 0 && (i === storitve.length - 1 ? " in " : ", ")}
+                    <Link href={`/storitve/${s.slug}`}>{s.navLabel}</Link>
+                  </span>
+                ))}
+                .
               </p>
             )}
           </div>
