@@ -12,6 +12,20 @@ const ratios: Record<string, string> = {
 };
 
 /**
+ * Ključ za React, izpeljan iz imena datoteke.
+ *
+ * Zakaj ne kar `foto.base`: ključi se serializirajo v tovor RSC, ki ga Next
+ * vdela v HTML kot navadno skripto. Google iz skript pobira nize, ki so videti
+ * kot naslovi, in jih da v vrsto za obisk — `base` pa je pot brez širine in
+ * končnice, za katero datoteke ni. V Search Console se je tako nabralo 180
+ * naslovov s stanjem 404. Samo ime datoteke ni videti kot naslov, znotraj ene
+ * galerije pa je enolično, ker so imena v cevovodu enolična po celi strani.
+ */
+export function fotoKljuc(foto: Foto) {
+  return foto.base.slice(foto.base.lastIndexOf("/") + 1);
+}
+
+/**
  * Slika v fiksnem razmerju stranic.
  *
  * Namerno brez next/image: ta doda odjemalski JS in med gradnjo optimizira

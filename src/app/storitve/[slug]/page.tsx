@@ -7,7 +7,7 @@ import { serviceSchema, faqSchema, breadcrumbSchema } from "@/lib/schema";
 import { JsonLd } from "@/components/JsonLd";
 import { Container, Section } from "@/components/Container";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { Figure } from "@/components/Figure";
+import { Figure, fotoKljuc } from "@/components/Figure";
 import { heroFoto, galerija, fotoPoImenu } from "@/content/images";
 import { testimonialsFor } from "@/content/testimonials";
 import { PriceBlock } from "@/components/PriceBlock";
@@ -170,7 +170,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {slike.map((f) => (
                 <Figure
-                  key={f.base}
+                  key={fotoKljuc(f)}
                   foto={f}
                   alt={f.alt}
                   ratio="4/3"

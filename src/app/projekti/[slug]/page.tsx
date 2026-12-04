@@ -15,7 +15,7 @@ import { breadcrumbSchema } from "@/lib/schema";
 import { JsonLd } from "@/components/JsonLd";
 import { Container, Section } from "@/components/Container";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { Figure } from "@/components/Figure";
+import { Figure, fotoKljuc } from "@/components/Figure";
 import { CtaBand } from "@/components/CtaBand";
 
 export function generateStaticParams() {
@@ -161,7 +161,7 @@ export default async function ProjektPage({ params }: { params: Promise<{ slug: 
                 const lezeca = f.w >= f.h;
                 return (
                   <Figure
-                    key={f.base}
+                    key={fotoKljuc(f)}
                     foto={f}
                     alt={f.alt}
                     ratio={lezeca ? "16/9" : "3/4"}
