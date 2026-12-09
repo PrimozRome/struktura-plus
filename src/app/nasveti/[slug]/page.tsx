@@ -80,7 +80,11 @@ export default async function NasvetPage({ params }: { params: Promise<{ slug: s
     { name: "Nasveti", path: "/nasveti" },
     { name: a.title, path: `/nasveti/${a.slug}` },
   ];
-  const cover = a.fotoGroup ? foto[a.fotoGroup]?.[0] : undefined;
+  const cover = a.naslovnica
+    ? fotoPoImenu(a.naslovnica.skupina, a.naslovnica.ime)
+    : a.fotoGroup
+      ? foto[a.fotoGroup]?.[0]
+      : undefined;
   // Prikažemo največ tri: polje `related` je širše, ker poganja tudi obratno
   // povezavo s storitvenih strani, na članku pa bi šest kartic razvodenelo.
   const related = a.related

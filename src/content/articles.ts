@@ -9,6 +9,126 @@ import type { Article } from "./types";
 
 export const articles: Article[] = [
   {
+    slug: "prezracevana-fasada",
+    topic: "Načrtovanje",
+    readMinutes: 7,
+    // Skupino lesene-fasade že uporablja članek o zaščiti, zato izrecna
+    // naslovnica: posnetek pritrjevanja letev je točno tema tega članka.
+    naslovnica: { skupina: "savna-vrtna-lopa", ime: "savna-fasada-letve" },
+    title: "Prezračevana fasada: kako je sestavljena in zakaj zdrži",
+    metaTitle: "Prezračevana fasada — sestava, zračna reža in najpogostejše napake",
+    metaDescription:
+      "Kako je sestavljena prezračevana fasada: vetrna zapora, podkonstrukcija, zračna reža in obloga. Zakaj odprtina spodaj in zgoraj odloči trajnost in katere štiri napake zasnovo izničijo.",
+    excerpt:
+      "Zakaj ima lesena fasada za oblogo prazen prostor, kaj se zgodi, ko ga ni, in katere štiri napake izničijo celotno zasnovo.",
+    datePublished: "2026-12-09",
+    dateModified: "2026-12-09",
+    targets: [
+      "prezračevana fasada",
+      "prezračevalna fasada",
+      "prezračevana lesena fasada",
+      "zračna reža fasada",
+      "podkonstrukcija lesene fasade",
+      "kako narediti leseno fasado",
+      "macesnova fasada",
+      "les za fasado",
+      "vetrna zapora fasada",
+      "wpc fasada prezračevana",
+    ],
+    sections: [
+      {
+        h2: "Kratek odgovor",
+        body: [
+          "Prezračevana fasada ni plast, ampak sestav, v katerem med izolacijo in vidno oblogo ostane prazen prostor. Ta prostor je tisto, kar fasadi podaljša življenje — ne premaz in ne vrsta lesa.",
+          "Zrak v reži se ob obsijani steni greje, se dviga in uhaja pod napuščem, spodaj pa se vleče nov. Tako odnaša vlago, ki pride z dežjem od zunaj in z vodno paro iz hiše od znotraj. Deska, ki se po dežju suši z obeh strani, zdrži bistveno dlje od take, ki je z zadnje strani naslonjena na izolacijo.",
+          "Pri leseni in WPC oblogi je to edina smiselna izvedba. WPC fasada je prezračevana vedno, ker se kompozitna deska drugače sploh ne da pravilno pritrditi.",
+        ],
+      },
+      {
+        h2: "Iz česa je sestavljena",
+        body: ["Od znotraj navzven si sledijo:"],
+        list: [
+          "Nosilna stena",
+          "Toplotna izolacija, običajno kamena volna ali lesna vlakna",
+          "Vetrna zapora — paropropustna folija, ki izolacijo brani pred vetrom in vodo, vodni pari iz hiše pa pusti skozi",
+          "Letve podkonstrukcije, ki ustvarijo zračno režo",
+          "Vidna obloga iz lesa, termolesa ali WPC-ja",
+        ],
+      },
+      {
+        h2: "Izolacija ni pogoj",
+        body: [
+          "Izolacija in prezračevanje sta dve ločeni odločitvi, ki se pri hiši običajno sprejmeta skupaj, nista pa isto.",
+          "Pri lopi, uti ali nadstrešku je pogosto samo obloga na podkonstrukciji in zračna reža vseeno ostane. Njen razlog je vlaga, ne toplota — deska se mora imeti kje posušiti tudi takrat, ko za njo ni ničesar drugega kot zid.",
+        ],
+      },
+      {
+        h2: "En sloj letev ali dva",
+        body: [
+          "To je najbolj spregledana podrobnost in prav ona odloči, ali reža sploh teče.",
+          "Pri vodoravni oblogi zadostuje en sloj navpičnih letev: deske se pritrdijo nanje, zrak pa med njimi prosto potuje navzgor.",
+          "Pri navpični oblogi sta potrebna dva. Najprej navpične letve, da zrak teče, nanje pa vodoravne, na katere se pritrdijo deske. Drugi sloj je mesto, kjer se najpogosteje varčuje — in ko ga ni, vodoravne letve režo razrežejo na predale, v katerih zrak obstoji.",
+        ],
+      },
+      {
+        h2: "Odprtina spodaj in zgoraj",
+        body: [
+          "Reža deluje samo, če ima vstop in izstop. Brez enega ali drugega je to prazen prostor, ne prezračevanje.",
+          "Spodaj pustimo odprtino po vsej dolžini fasade in jo zapremo z mrežico proti mrčesu in glodavcem — tako gosto, da ustavi žuželke, in tako odprto, da ne zadrži pretoka. Zgoraj izstop uredimo pod napuščem ali z zaključno letvijo, ki pusti enako široko špranjo.",
+          "Širino reže v praksi delamo od 30 do 40 milimetrov. Več ni škodljivo, manj pa hitro postane, ker se ob najmanjši nenatančnosti reža ponekod tudi zapre.",
+        ],
+      },
+      {
+        h2: "Kaj se zgodi brez zračne reže",
+        body: [
+          "Obloga, pritrjena neposredno na izolacijo ali na zid, se po dežju suši samo z ene strani.",
+          "Les se zato krči neenakomerno in se zvije, razpoke se odprejo, na zadnji strani pa se začne razkrajati, preden se od zunaj karkoli vidi. Ko se pokaže, je obloga običajno za zamenjavo in ne za obnovo.",
+          "WPC ne gnije, se pa za zaprto oblogo nabere toplota in deska se bolj razteza. Posledica so izbočene deske in iztrgane pritrditve.",
+        ],
+      },
+      {
+        h2: "Štiri napake, ki izničijo zasnovo",
+        list: [
+          "Zasuta ali zaprta spodnja odprtina — zemlja, grmovje ali naslonjena drva ob robu fasade",
+          "Manjkajoč drugi sloj letev pri navpični oblogi",
+          "Paronepropustna folija namesto vetrne zapore: para iz hiše se ustavi v izolaciji",
+          "Premajhne raztezne reže med deskami, ki ob nabrekanju oblogo iztisnejo iz pritrditev",
+        ],
+      },
+      {
+        h2: "Kaj to pomeni za ceno",
+        body: [
+          "Prezračevana fasada je dražja od kontaktne. Stiropor z ometom je manj slojev in manj dela, to je pošteno povedati.",
+          "V zameno dobite dvoje. Konstrukcijo, ki vlago prenese, namesto da bi se ji poskušala upreti, in oblogo, ki se da popraviti po kosih — poškodovano desko zamenjate, ne da bi se lotili cele stene.",
+          "Pri nas se lesena fasada začne pri 110 €/m², WPC pri 150 €/m². V obeh primerih je podkonstrukcija z režo vključena, ker brez nje to ni prezračevana fasada.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Kako široka mora biti zračna reža?",
+        a: "V praksi delamo od 30 do 40 milimetrov, po vsej višini enako. Pomembnejša od same širine sta odprtina spodaj in izstop zgoraj — brez njiju tudi široka reža ne deluje.",
+      },
+      {
+        q: "Ali prezračevana fasada potrebuje izolacijo?",
+        a: "Ne. Pri hiši gresta izolacija in prezračevanje običajno skupaj, pri lopi ali nadstrešku pa je pogosto samo obloga na podkonstrukciji. Zračna reža ostane, ker je njen razlog vlaga, ne toplota.",
+      },
+      {
+        q: "Ali je WPC fasada tudi prezračevana?",
+        a: "Vedno. Kompozitne deske se pritrjujejo na podkonstrukcijo z razteznimi režami in se na podlago ne lepijo, zato zračni sloj nastane sam po sebi.",
+      },
+      {
+        q: "Ali se da prezračevana fasada narediti na obstoječo hišo?",
+        a: "Da, in to je pogost primer. Na obstoječo steno pritrdimo podkonstrukcijo, po potrebi z izolacijo, nato oblogo. Preveriti je treba nosilnost podlage za sidranje in to, da zaključki okoli oken in pod napuščem ostanejo smiselni.",
+      },
+      {
+        q: "Ali lesena obloga brez premaza v prezračevani fasadi zdrži?",
+        a: "Zdrži. Trajnost odloči zračni sloj, ne premaz — ta vpliva na barvo in na to, koliko se les razteza in krči. Fasada brez premaza posivi in zdrži enako dolgo.",
+      },
+    ],
+    related: ["lesene-fasade", "wpc-fasade"],
+  },
+  {
     slug: "vrste-lesa-za-zunanjo-uporabo",
     cornerstone: true,
     pinned: true,

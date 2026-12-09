@@ -100,6 +100,11 @@ export type Article = {
   readMinutes?: number;
   /** Mapa v public/slike, iz katere vzamemo sliko za kartico. */
   fotoGroup?: string;
+  /**
+   * Izrecna naslovnica, kadar `fotoGroup` ne zadošča — skupino si lahko deli
+   * več člankov in takrat bi dobili enako sliko. Ima prednost pred `fotoGroup`.
+   */
+  naslovnica?: { skupina: string; ime: string };
   datePublished: string;
   dateModified: string;
   targets: string[];

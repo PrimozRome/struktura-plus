@@ -1,10 +1,11 @@
 import Link from "next/link";
 import type { Article } from "@/content/types";
-import { foto } from "@/content/images";
+import { foto, fotoPoImenu } from "@/content/images";
 import { Figure } from "@/components/Figure";
 
 /** Druga fotografija iz skupine, da se kartica članka ne ponavlja s hero sliko storitve. */
 function fotoZaClanek(a: Article) {
+  if (a.naslovnica) return fotoPoImenu(a.naslovnica.skupina, a.naslovnica.ime);
   const skupina = a.fotoGroup ? foto[a.fotoGroup] : undefined;
   if (!skupina?.length) return undefined;
   return skupina[1] ?? skupina[0];
