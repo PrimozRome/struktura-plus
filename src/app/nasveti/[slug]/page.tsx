@@ -15,6 +15,7 @@ import { Faq } from "@/components/Faq";
 import { CtaBand } from "@/components/CtaBand";
 import { ServiceCard, SERVICE_CARD_SIZES_OZKO } from "@/components/ServiceCard";
 import { Figure } from "@/components/Figure";
+import { Risba } from "@/components/Risbe";
 import { foto, fotoPoImenu } from "@/content/images";
 
 export function generateStaticParams() {
@@ -172,6 +173,7 @@ export default async function NasvetPage({ params }: { params: Promise<{ slug: s
                     ))}
                   </ul>
                 )}
+                <Risba ime={s.risba} />
                 {a.slug === "vrste-lesa-za-zunanjo-uporabo" && s.h2 === "Primerjalna tabela" && <WoodsTable />}
               </section>
             ))}

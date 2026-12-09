@@ -4,6 +4,11 @@ export type ServiceSection = {
   h2: string;
   body?: string[];
   list?: string[];
+  /**
+   * Ime razlagalne risbe iz components/Risbe.tsx. Izriše se pod besedilom
+   * razdelka. Neznano ime ne izriše ničesar, zato risba nikoli ne podre strani.
+   */
+  risba?: string;
 };
 
 export type PriceBlockData = {

@@ -54,6 +54,7 @@ export const articles: Article[] = [
           "Letve podkonstrukcije, ki ustvarijo zračno režo",
           "Vidna obloga iz lesa, termolesa ali WPC-ja",
         ],
+        risba: "sestav",
       },
       {
         h2: "Izolacija ni pogoj",
@@ -69,6 +70,7 @@ export const articles: Article[] = [
           "Pri vodoravni oblogi zadostuje en sloj navpičnih letev: deske se pritrdijo nanje, zrak pa med njimi prosto potuje navzgor.",
           "Pri navpični oblogi sta potrebna dva. Najprej navpične letve, da zrak teče, nanje pa vodoravne, na katere se pritrdijo deske. Drugi sloj je mesto, kjer se najpogosteje varčuje — in ko ga ni, vodoravne letve režo razrežejo na predale, v katerih zrak obstoji.",
         ],
+        risba: "letve",
       },
       {
         h2: "Odprtina spodaj in zgoraj",
@@ -77,6 +79,7 @@ export const articles: Article[] = [
           "Spodaj pustimo odprtino po vsej dolžini fasade in jo zapremo z mrežico proti mrčesu in glodavcem — tako gosto, da ustavi žuželke, in tako odprto, da ne zadrži pretoka. Zgoraj izstop uredimo pod napuščem ali z zaključno letvijo, ki pusti enako široko špranjo.",
           "Širino reže v praksi delamo od 30 do 40 milimetrov. Več ni škodljivo, manj pa hitro postane, ker se ob najmanjši nenatančnosti reža ponekod tudi zapre.",
         ],
+        risba: "zrak",
       },
       {
         h2: "Kaj se zgodi brez zračne reže",

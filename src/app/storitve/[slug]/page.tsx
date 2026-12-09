@@ -8,6 +8,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { Container, Section } from "@/components/Container";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Figure, fotoKljuc } from "@/components/Figure";
+import { Risba } from "@/components/Risbe";
 import { heroFoto, galerija, fotoPoImenu } from "@/content/images";
 import { testimonialsFor } from "@/content/testimonials";
 import { PriceBlock } from "@/components/PriceBlock";
@@ -125,6 +126,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                       ))}
                     </ul>
                   )}
+                  <Risba ime={section.risba} />
                 </section>
               ))}
 
