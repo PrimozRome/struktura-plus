@@ -12,6 +12,9 @@ export const metadata = pageMeta({
 
 /**
  * ⚠️ PRED ZAGONOM PREVERI:
+ * 0. Cloudflare je vpisan kot obdelovalec (Turnstile na kontaktnem obrazcu).
+ *    Preveri, ali je sklenjena pogodba o obdelavi (DPA) in ali spodaj navedeni
+ *    vpis v okvir EU–US Data Privacy Framework še drži.
  * 1. Resend je vpisan kot obdelovalec. Preveri še, ali je sklenjena pogodba o obdelavi
  *    podatkov (DPA) — Resend jo ponuja — in ali standardne pogodbene klavzule držijo.
  * 2. Da poštni predal info@strukturaplus.si dejansko obstaja in ga nekdo bere.
@@ -90,6 +93,16 @@ export default function Page() {
           vpisujete podatkov, ki za pripravo ponudbe niso potrebni — zlasti ne podatkov o zdravju,
           finančnem stanju ali drugih občutljivih okoliščinah.
         </p>
+        <h3>Zaščita obrazca pred neželeno pošto</h3>
+        <p>
+          Preden obrazec oddate, se izvede preverjanje Cloudflare Turnstile, ki loči ljudi od
+          samodejnih programov. Pri tem se Cloudflaru posredujeta vaš IP naslov in tehnični
+          podatek o brskalniku; vsebina obrazca se pri tem ne pošlje nikamor. Preverjanje
+          izvajamo na podlagi zakonitega interesa (člen 6(1)(f) Splošne uredbe), da obrazec
+          ostane uporaben — brez te zaščite je prejemal velike količine neželenih oddaj.
+          Turnstile ne postavlja oglaševalskih piškotkov in se ne uporablja za sledenje.
+        </p>
+
         <h3>Tehnični podatki ob obisku</h3>
         <ul>
           <li>IP naslov</li>
@@ -203,6 +216,12 @@ export default function Page() {
             oddanega obrazca skupaj s priloženimi datotekami posreduje na naš e-poštni naslov in
             jo obdeluje izključno za ta namen. Ker gre za prenos v Združene države, torej v tretjo
             državo, prenos poteka na podlagi standardnih pogodbenih klavzul Evropske komisije.
+          </li>
+          <li>
+            <strong>Cloudflare (Cloudflare, Inc., ZDA):</strong> izvaja preverjanje, da obrazca
+            ne oddaja samodejni program. Obdela vaš IP naslov in tehnične podatke o brskalniku,
+            ne pa vsebine obrazca. Cloudflare navaja vpis v okvir EU–US Data Privacy Framework,
+            prenos pa dodatno pokrivajo standardne pogodbene klavzule Evropske komisije.
           </li>
           <li>
             <strong>Google (Google Ireland Limited, Irska):</strong> če privolite v merjenje obiska,

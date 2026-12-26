@@ -41,7 +41,13 @@ export default async function KontaktPage({
           </p>
 
           <div className="mt-12 grid gap-12 lg:grid-cols-[1fr_320px] lg:gap-16">
-            <ContactForm napaka={napaka === "polja" || napaka === "posta" ? napaka : undefined} />
+            <ContactForm
+              napaka={
+                napaka === "polja" || napaka === "posta" || napaka === "preverjanje"
+                  ? napaka
+                  : undefined
+              }
+            />
 
             <aside className="flex flex-col gap-8 lg:border-l lg:border-[var(--border)] lg:pl-10">
               <div>

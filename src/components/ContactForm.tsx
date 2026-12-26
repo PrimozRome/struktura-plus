@@ -2,12 +2,13 @@ import { business } from "@/content/business";
 import { submitInquiry } from "@/app/kontakt/actions";
 import { MAX_DATOTEK, MAX_MB, ACCEPT } from "@/lib/priloge";
 import { services } from "@/content/services";
+import { TurnstilePolje } from "@/components/Turnstile";
 
 /**
  * Server Component s Server Action: obrazec deluje brez JavaScripta,
  * validacija na odjemalcu je prek HTML5 atributov. Nič hidracije, nič vpliva na INP.
  */
-export function ContactForm({ napaka }: { napaka?: "polja" | "posta" }) {
+export function ContactForm({ napaka }: { napaka?: "polja" | "posta" | "preverjanje" }) {
   return (
     <form action={submitInquiry} id="obrazec" className="flex flex-col gap-5" noValidate={false}>
       {napaka === "polja" && (
@@ -15,6 +16,12 @@ export function ContactForm({ napaka }: { napaka?: "polja" | "posta" }) {
           Nekaj polj ni bilo izpolnjenih pravilno. Preverite ime, e-naslov, sporočilo in
           soglasje — in če ste pripeli datoteke, ali jih ni več kot {MAX_DATOTEK} oziroma
           skupaj več kot {MAX_MB} MB.
+        </p>
+      )}
+      {napaka === "preverjanje" && (
+        <p role="alert" className="sp-error rounded-[var(--radius-sm)] border border-[var(--napaka)] p-3">
+          Preverjanja, da niste robot, ni bilo mogoče zaključiti. Osvežite stran in poskusite
+          znova — ali pokličite na {business.phoneDisplay}, da se povpraševanje ne izgubi.
         </p>
       )}
       {napaka === "posta" && (
@@ -108,6 +115,8 @@ export function ContactForm({ napaka }: { napaka?: "polja" | "posta" }) {
           Strinjam se z obdelavo osebnih podatkov za namen priprave ponudbe. <span className="sp-req">*</span>
         </label>
       </div>
+
+      <TurnstilePolje />
 
       <button type="submit" className="sp-btn sp-btn--primary self-start">Pošlji povpraševanje</button>
     </form>

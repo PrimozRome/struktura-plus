@@ -1,9 +1,11 @@
 "use server";
 
 import { redirect } from "next/navigation";
+import { headers } from "next/headers";
 import { services } from "@/content/services";
 import { MAX_DATOTEK, MAX_MB, DOVOLJENI_TIPI, type PrilogaZVsebino } from "@/lib/priloge";
 import { posljiPovprasevanje } from "@/lib/posta";
+import { preveriTurnstile } from "@/lib/turnstile";
 
 /**
  * Pobere priloge iz obrazca in zavrne, kar ne sodi vanje.
@@ -37,6 +39,15 @@ export async function submitInquiry(formData: FormData) {
   // Parametra oddano=1 namenoma ne dobi, da bot ne sproži dogodka v GA4.
   if ((formData.get("company") as string)?.length) {
     redirect("/hvala");
+  }
+
+  // Preverjanje pred vsem ostalim: dokler ne vemo, da na drugi strani ni bot,
+  // ne beremo priponk v pomnilnik in ne pošiljamo pošte. Branje priponk je
+  // najdražji del akcije in brez te ovire bi bilo samo po sebi tarča.
+  const zeton = String(formData.get("cf-turnstile-response") ?? "");
+  const ip = (await headers()).get("x-forwarded-for")?.split(",")[0]?.trim();
+  if (!(await preveriTurnstile(zeton, ip))) {
+    redirect("/kontakt?napaka=preverjanje#obrazec");
   }
 
   const get = (k: string) => String(formData.get(k) ?? "").trim();

@@ -96,7 +96,8 @@ export default function Page() {
         <h2>Kaj se naloži v vsakem primeru</h2>
         <p>
           Ne glede na vašo odločitev stran ob obisku ne pošlje nobenega zahtevka drugim tujim
-          strežnikom. Konkretno:
+          strežnikom. Edina izjema je stran s kontaktnim obrazcem, kjer teče preverjanje proti
+          neželeni pošti; opisano je na koncu tega seznama. Konkretno:
         </p>
         <ul>
           <li>
@@ -106,8 +107,8 @@ export default function Page() {
           </li>
           <li>
             <strong>Obrazec za povpraševanje teče na naši strani.</strong> Podatki iz obrazca se
-            obdelajo na strežniku spletne strani in posredujejo na naš e-poštni naslov. V brskalnik
-            se pri tem ne zapiše nič.
+            obdelajo na strežniku spletne strani in posredujejo na naš e-poštni naslov. Njihove
+            vsebine ne dobi noben drug zunanji ponudnik razen tistega za dostavo e-pošte.
           </li>
           <li>
             <strong>Slike in vsebina so naše.</strong> Fotografije se nalagajo z iste domene, ne z
@@ -116,6 +117,14 @@ export default function Page() {
           <li>
             <strong>Ni vgrajenih zunanjih vsebin.</strong> Na strani ni vgrajenega zemljevida,
             videoposnetkov ali gumbov družbenih omrežij, ki bi sami postavili piškotek.
+          </li>
+          <li>
+            <strong>Preverjanje proti neželeni pošti na strani Kontakt.</strong> Samo na tej strani
+            se naloži Cloudflare Turnstile, ki loči ljudi od samodejnih programov. Pri tem se
+            Cloudflaru posredujeta vaš IP naslov in tehnični podatek o brskalniku, Turnstile pa si
+            v brskalniku lahko začasno shrani zapis, ki ga preverjanje potrebuje. Ta zapis je nujen
+            za varnost obrazca, zato zanj privolitev ni potrebna, za oglaševanje ali sledenje pa se
+            ne uporablja. Brez te zaščite je obrazec prejemal velike količine neželenih oddaj.
           </li>
         </ul>
       </section>

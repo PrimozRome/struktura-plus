@@ -6,6 +6,7 @@ import { Footer } from "@/components/Footer";
 import { JsonLd } from "@/components/JsonLd";
 import { businessSchema, websiteSchema } from "@/lib/schema";
 import { ConsentBanner } from "@/components/Consent";
+import { TurnstileLoader } from "@/components/Turnstile";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -68,6 +69,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Footer />
         <JsonLd data={[businessSchema(), websiteSchema()]} />
         <ConsentBanner />
+        <TurnstileLoader />
       </body>
     </html>
   );

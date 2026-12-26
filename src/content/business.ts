@@ -59,7 +59,7 @@ export const business = {
  * Datum zadnje posodobitve pravnih besedil (piškotki, zasebnost, splošni pogoji).
  * En vir za vse tri strani — ob vsaki vsebinski spremembi ga je treba dvigniti.
  */
-export const legalUpdated = "2026-10-13";
+export const legalUpdated = "2026-12-26";
 
 const MESECI = [
   "januar", "februar", "marec", "april", "maj", "junij",
